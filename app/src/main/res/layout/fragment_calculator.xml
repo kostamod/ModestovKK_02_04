@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:minHeight="600dp"
+        android:focusableInTouchMode="true">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="23">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="52dp"
+                android:id="@+id/back"
+                android:text="⟵  на главное меню"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#385E40"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:translationY="12dp"
+                android:gravity="center"
+                android:text="Кредитный калькулятор"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+        </FrameLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="71"
+            android:background="#84D86A"
+            android:orientation="vertical"
+            android:paddingHorizontal="26dp">
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="30dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="6dp"
+                android:background="@drawable/bank_card">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Сколько вам нужно"
+                    android:textSize="17sp"
+                    android:textColor="#111111"
+                    android:id="@+id/amount"
+                    android:textStyle="bold"
+                    android:paddingStart="12dp" />
+                <SeekBar
+                    android:layout_width="match_parent"
+                    android:layout_height="24dp"
+                    android:id="@+id/slider"
+                    android:max="70"
+                    android:progress="25"
+                    android:contentDescription="Сумма кредита"
+                    android:progressTint="#DEDEDE"
+                    android:thumbTint="#84D86A" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="от 30 000"
+                        android:textSize="12sp"
+                        android:textColor="#111111"
+                        android:layout_weight="1" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="до 100 000"
+                        android:textSize="12sp"
+                        android:textColor="#111111" />
+                </LinearLayout>
+            </LinearLayout>
+            <EditText
+                android:layout_width="166dp"
+                android:layout_height="42dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="18dp"
+                android:id="@+id/months"
+                android:gravity="center"
+                android:hint="введите срок кредита"
+                android:inputType="number"
+                android:singleLine="true"
+                android:textSize="13sp"
+                android:textColor="#111111"
+                android:textColorHint="#333333"
+                android:background="@drawable/bank_pill" />
+            <android.widget.Button
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:id="@+id/calculate"
+                android:text="РАССЧИТАТЬ"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bank_button"
+                android:stateListAnimator="@null"
+                android:layout_marginTop="18dp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="28dp"
+                android:gravity="center"
+                android:paddingHorizontal="10dp"
+                android:text="ежемесячный платёж"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:background="@drawable/bank_pill" />
+        </LinearLayout>
+        <Space
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:layout_weight="6" />
+    </LinearLayout>
+</ScrollView>
